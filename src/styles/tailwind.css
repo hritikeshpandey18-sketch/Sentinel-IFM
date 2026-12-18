@@ -1,0 +1,25 @@
+@import 'tailwindcss' source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+
+/* Sentinel design tokens — enterprise corporate system.
+   ink   = primary navy (text, dark surfaces)
+   hivis = brand gold accent; a FILL colour (always with ink text), never text on light backgrounds.
+   brand = logo blue, for links and small highlights. */
+@theme {
+  --color-ink: #0C1A3D;
+  --color-navy-950: #060E2A;
+  --color-navy-800: #1A2E6E;
+  --color-mist: #E5EBF8;
+  --color-concrete: #F4F6FC;
+  --color-hivis: #F5B731;
+  --color-gold-600: #C98E12;
+  --color-steel: #4A5776;
+  --color-brand: #2046D0;
+  --color-signal: #D7263D;
+  --color-royal: #1A31A3;
+  --color-go: #167A5E;
+  --font-display: 'Archivo Variable', 'Archivo', Arial, sans-serif;
+  --font-sans: 'Public Sans Variable', 'Public Sans', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  --shadow-card: 0 1px 2px rgba(12, 26, 61, 0.04), 0 8px 24px -6px rgba(12, 26, 61, 0.10);
+  --shadow-lift: 0 2px 4px rgba(12, 26, 61, 0.05), 0 24px 48px -12px rgba(12, 26, 61, 0.24);
+}
